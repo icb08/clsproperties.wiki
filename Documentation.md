@@ -5,3 +5,4 @@ This is the full documentation for the `clsproperties` library. Details on the u
 > 
 > - **[Installation](#Installation)**
 > - **[Importation](#Importation)**
+> - **[Classes](#Classes)**
