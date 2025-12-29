@@ -1,4 +1,4 @@
-All major, minor and patch release notes will be documented here, with details on added, removed, changed and fixed features.
+This is the change log for the `clsproperties` library. Release notes for all major, minor and patch releases will be documented here, with details on added, removed, changed and fixed features.
 
 > [!TIP]
 > If you have an older version of the library and want to update it, run the following command in the python console:
