@@ -34,7 +34,6 @@ The `classproperty` class aims to emulate the behaviours of python's built-in `p
 
 - **Python 3.6+**
 > To check your python version, run the following command in the python console:
-If you have an older version of the library and want to update it, run the following command in the python console:
 > 
 > <details open><summary>Windows</summary>
 > 
