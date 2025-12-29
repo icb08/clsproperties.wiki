@@ -1,5 +1,3 @@
-# Change Log
-
 All major, minor and patch release notes will be documented here, with details on added, removed, changed and fixed features.
 
 > [!TIP]
