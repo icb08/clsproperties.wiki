@@ -30,6 +30,8 @@ The `classproperty` class aims to emulate the behaviours of Python's built-in `p
 
 # Installation
 
+To use this library, it must first be installed.
+
 ## Requirements
 
 - **Python 3.6+**
