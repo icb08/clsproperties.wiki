@@ -8,6 +8,15 @@ The `classproperty` class aims to emulate the behaviours of python's built-in `p
 
 ---
 
+## Links
+- **[Source Code](https://github.com/icb08/clsproperties)**
+- **[Documentation](#Documentation)**
+- **[Issues](https://github.com/icb08/clsproperties/issues)**
+- **[Changelog](https://github.com/icb08/clsproperties/blob/main/CHANGELOG.md)**
+- **[License](https://github.com/icb08/clsproperties/blob/main/LICENSE)**
+
+---
+
 ## Documentation
 
 - **[Installation](#Installation)**
