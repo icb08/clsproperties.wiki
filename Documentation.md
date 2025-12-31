@@ -32,28 +32,30 @@ The `classproperty` class aims to emulate the behaviours of Python's built-in `p
 
 To use this library, it must first be installed.
 
-## Requirements
-
-- **Python 3.6+**
-> To check your Python version, run the following command in the Python console:
+> [!IMPORTANT]
 > 
-> <details open><summary>Windows</summary>
+> ## Requirements
 > 
-> ```
-> py --version
-> ```
-> 
-> </details>
-> 
-> <details><summary>Unix / macOS</summary>
-> 
-> ```
-> python3 --version
-> ```
-> 
-> </details>
-> 
-> This library requires Python version 3.6 or later. If you have an older version of Python and want to update it, install a later version from https://python.org/
+> - **Python 3.6+**
+> > To check your Python version, run the following command in the Python console:
+> > 
+> > <details open><summary>Windows</summary>
+> > 
+> > ```
+> > py --version
+> > ```
+> > 
+> > </details>
+> > 
+> > <details><summary>Unix / macOS</summary>
+> > 
+> > ```
+> > python3 --version
+> > ```
+> > 
+> > </details>
+> > 
+> > This library requires Python version 3.6 or later. If you have an older version of Python and want to update it, install a later version from https://python.org/
 
 ## Installing clsproperties
 
