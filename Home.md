@@ -16,7 +16,7 @@ The `classproperty` class aims to emulate the behaviours of Python's built-in `p
 
 ---
 
-# Wiki Pages
+# Pages
 
 ## [Documentation](https://github.com/icb08/clsproperties/wiki/Documentation)
 
