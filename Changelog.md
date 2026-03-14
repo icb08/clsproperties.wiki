@@ -22,6 +22,5 @@ This is the change log for the `clsproperties` library. Release notes for all ma
 ---
 
 # *[1.0.0] - 29/12/2025* <a name="1-0-0"></a>
-
 ## Added
 -
