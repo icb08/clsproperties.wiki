@@ -10,7 +10,6 @@ This is the full documentation for the `clsproperties` library. Details on the i
 ---
 
 # Installation
-
 To use this library, it must first be installed.
 
 > [!IMPORTANT]
@@ -39,7 +38,6 @@ To use this library, it must first be installed.
 > > This library requires Python version 3.6 or later. If you have an older version of Python and want to update it, install a later version from https://python.org/
 
 ## Installing clsproperties
-
 To install this library, run the following command in the Python console:
 
 <details open><summary>Windows</summary>
@@ -80,5 +78,4 @@ python3 -m pip install clsproperties --upgrade
 ---
 
 # Importation
-
 To import this library, 
