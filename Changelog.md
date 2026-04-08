@@ -21,7 +21,22 @@ This is the change log for the `clsproperties` library. Release notes for all ma
 
 ---
 
-# *[1.0.0] - 08/04/2025* <a name="1-0-0"></a>
+# *[1.0.1] - 09/04/2026* <a name="1-0-1"></a>
+## Added
+N/A
+
+## Removed
+N/A
+
+## Changed
+- Changed wording in pyproject.toml description.
+
+## Fixed
+N/A
+
+---
+
+# *[1.0.0] - 08/04/2026* <a name="1-0-0"></a>
 ## Added
 - Added `classproperty` objects.
 - Added `ClassPropertyMeta` objects.
