@@ -1,4 +1,4 @@
-This is the full documentation for the `clsproperties` library. Details on the installation and usage of the library will be documented here.
+This is the full documentation for the `clsproperties` library. Details on the installation, importation and implementation of the library will be documented here.
 
 > [!NOTE]
 > Skip to the relevant section:
@@ -57,7 +57,7 @@ python3 -m pip install clsproperties
 </details>
 
 ## Updating clsproperties
-If you have an older version of the library and want to update it, run the following command in the Python console:
+To update an older version of this library, run the following command in the Python console:
 
 <details open><summary>Windows</summary>
 
@@ -78,4 +78,4 @@ python3 -m pip install clsproperties --upgrade
 ---
 
 # Importation
-To import this library, 
+Once installed, to use this library, it must be imported. This can be done in 3 ways.
