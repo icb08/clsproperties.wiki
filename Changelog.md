@@ -21,6 +21,20 @@ This is the change log for the `clsproperties` library. Release notes for all ma
 
 ---
 
+# *[1.0.2] - 07/07/2026* <a name="1-0-2"></a>
+## Added
+N/A
+
+## Removed
+N/A
+
+## Changed
+- Changed from flat layout to src layout.
+- Changed from package to module.
+
+## Fixed
+N/A
+
 # *[1.0.1] - 09/04/2026* <a name="1-0-1"></a>
 ## Added
 N/A
