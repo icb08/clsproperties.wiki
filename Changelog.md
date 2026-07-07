@@ -23,7 +23,8 @@ This is the change log for the `clsproperties` library. Release notes for all ma
 
 # *[1.0.2] - 07/07/2026* <a name="1-0-2"></a>
 ## Added
-- Tests directory.
+- `tests/` folder.
+- `.gitignore` file.
 
 ## Removed
 N/A
