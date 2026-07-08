@@ -21,7 +21,7 @@ This is the change log for the `clsproperties` library. Release notes for all ma
 
 ---
 
-# *[1.0.3] - 08/07/2026* <a name="1-0-3"></a>
+# *[v1.0.3] - 08/07/2026* <a name="1-0-3"></a>
 ## Added
 N/A
 
@@ -34,7 +34,7 @@ N/A
 ## Fixed
 N/A
 
-# *[1.0.2] - 07/07/2026* <a name="1-0-2"></a>
+# *[v1.0.2] - 07/07/2026* <a name="1-0-2"></a>
 ## Added
 - `tests/` folder.
 - `.gitignore` file.
@@ -49,7 +49,7 @@ N/A
 ## Fixed
 N/A
 
-# *[1.0.1] - 09/04/2026* <a name="1-0-1"></a>
+# *[v1.0.1] - 09/04/2026* <a name="1-0-1"></a>
 ## Added
 N/A
 
@@ -64,7 +64,7 @@ N/A
 
 ---
 
-# *[1.0.0] - 08/04/2026* <a name="1-0-0"></a>
+# *[v1.0.0] - 08/04/2026* <a name="1-0-0"></a>
 ## Added
 - Added `classproperty` objects.
 - Added `ClassPropertyMeta` objects.
