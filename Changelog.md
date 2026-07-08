@@ -21,6 +21,19 @@ This is the change log for the `clsproperties` library. Release notes for all ma
 
 ---
 
+# *[1.0.3] - 08/07/2026* <a name="1-0-3"></a>
+## Added
+N/A
+
+## Removed
+N/A
+
+## Changed
+- Changed back from module to package, in order to conform to standard Python packaging.
+
+## Fixed
+N/A
+
 # *[1.0.2] - 07/07/2026* <a name="1-0-2"></a>
 ## Added
 - `tests/` folder.
